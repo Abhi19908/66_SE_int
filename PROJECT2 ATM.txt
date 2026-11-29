@@ -1,0 +1,486 @@
+1. Development of problem statements. 
+
+Aim
+To develop the problem statement for the Online ATM System.
+
+Problem Statement
+The existing ATM system provides basic banking services but may involve limitations such as limited transaction options, security concerns, and dependency on manual verification. Customers need a convenient and secure system to perform banking transactions such as cash withdrawal, balance enquiry, cash deposit, fund transfer, and PIN change.
+
+The Online ATM System provides a computerized platform where users can securely authenticate themselves and perform various banking transactions. The system verifies customer details, processes transactions, updates account information, and maintains transaction records.
+
+Objectives
+Reduce manual banking work.
+
+Provide secure and convenient ATM services.
+
+Enable online balance enquiry.
+
+Allow cash withdrawal and deposit.
+
+Provide fund transfer facilities.
+
+Enable PIN change.
+
+Maintain transaction records securely.
+
+Reduce transaction processing time.
+
+Modules
+User/Card Authentication
+
+User Login/PIN Verification
+
+Balance Enquiry
+
+Cash Withdrawal
+
+Cash Deposit
+
+Fund Transfer
+
+PIN Change
+
+Mini Statement
+
+Transaction Management
+
+Admin/Bank Management
+
+Result
+The problem statement for the Online ATM System was successfully developed.
+==============================================================================
+2. Preparation of Software Requirement Specification Document, Design Documents 
+and Testing Phase related documents. 
+1. Introduction
+The Online ATM System is a computerized banking system that allows customers to perform banking transactions through an ATM. The system provides secure authentication and enables users to withdraw cash, deposit cash, check balance, transfer funds, change PIN, and view transaction details.
+
+2. Functional Requirements
+The system shall:
+
+Allow customers to enter ATM card details.
+
+Authenticate customers using their PIN.
+
+Allow customers to check account balance.
+
+Allow customers to withdraw cash.
+
+Allow customers to deposit cash.
+
+Allow customers to transfer funds.
+
+Allow customers to change their PIN.
+
+Generate a mini statement.
+
+Record all successful transactions.
+
+Display appropriate error messages for invalid transactions.
+
+Allow customers to safely end their ATM session.
+
+3. Non-Functional Requirements
+Security: Customer and transaction information must be protected.
+
+Reliability: Transactions should be processed accurately.
+
+Performance: The system should respond quickly to user requests.
+
+Usability: The interface should be simple and user-friendly.
+
+Availability: The ATM system should be available whenever banking services are operational.
+
+Maintainability: The system should be easy to maintain and update.
+
+4. Hardware Requirements
+Computer/ATM terminal
+
+Card reader
+
+Keypad
+
+Display screen
+
+Cash dispenser
+
+Receipt printer
+
+Network connection
+
+5. Software Requirements
+Operating System: Windows/Linux
+
+Database: MySQL/Oracle
+
+Programming Language: Java/Python/C#
+
+Web/Application Server: As required
+
+CASE/UML Design Tool
+===================================================================
+3. Preparation of Software Configuration Management and Risk Management related 
+documents. 
+A. Software Configuration Management (SCM)
+Aim
+To prepare the Software Configuration Management document for the Online ATM System in order to control, track, and maintain changes made to software documents, source code, database, and other project components.
+
+1. Configuration Items
+The following items are considered configuration items in the Online ATM System:
+
+Software Requirement Specification (SRS)
+System Design Document
+UML diagrams
+Source code
+Database design and database scripts
+Test plans and test cases
+User interface designs
+User manuals
+Configuration and deployment files
+Project reports and documentation
+2. Version Control
+Version control is used to maintain different versions of project files and to track changes.
+
+Example:
+
+Version	Description	Status
+1.0	Initial SRS document	Approved
+1.1	Updated functional requirements	Revised
+2.0	Final design document	Approved
+2.1	Updated test cases	Revised
+A version control system such as Git can be used to manage the source code and documents.
+
+3. Change Management
+Any modification to the system should follow a controlled change process:
+
+Identify the required change.
+Submit a change request.
+Analyze the impact of the change.
+Approve or reject the change.
+Implement the approved change.
+Test the modification.
+Update the relevant documentation.
+Create a new version/release.
+4. Configuration Status Accounting
+Configuration status accounting maintains information about the current status of project components.
+
+The following information should be recorded:
+
+Configuration item name
+Version number
+Date of modification
+Person responsible for modification
+Description of changes
+Approval status
+5. Configuration Audit
+Regular audits are performed to ensure that:
+
+All required documents are available.
+Correct versions are being used.
+Approved changes have been implemented.
+Source code and documentation are synchronized.
+Unauthorized modifications have not been made.
+
+B. Risk Management
+Possible risks in the Online ATM System include:
+
+Unauthorized access to customer accounts.
+Incorrect PIN authentication.
+Network failure during transactions.
+Database failure or data corruption.
+Cash dispenser malfunction.
+Incorrect transaction processing.
+Loss of transaction records.
+Software bugs.
+Hardware failure.
+Power failure.
+Data security and privacy issues.
+ 
+2. Risk Analysis
+Risk	                         Probability	Impact	Risk Level
+Unauthorized access	            Medium	High	        High
+Network failure	                  Medium	High	        High
+Database failure	                  Low	      High	       Medium
+Cash dispenser failure	           Medium	      High	        High
+Software bugs	                  Medium	Medium	Medium
+Power failure	                  Medium	Medium	Medium
+Data loss	                        Low	       High  	Medium
+Incorrect transaction processing	Low	       High  	High
+Hardware failure	                  Medium	Medium	Medium
+PIN/security breach	             Low	        High	High
+
+3. Risk Mitigation
+
+Use secure PIN authentication and encryption.
+Implement account lockout after multiple invalid PIN attempts.
+Maintain transaction logs.
+Use database backup and recovery mechanisms.
+Validate all transactions before updating account balances.
+Provide proper error handling for network failures.
+Perform regular software and hardware maintenance.
+Test cash dispensing and transaction processing thoroughly.
+Use backup power systems where required.
+Restrict administrative access to authorized personnel.
+
+4. Risk Monitoring
+Risks should be monitored throughout the development and operational phases. Any newly identified risk should be recorded, analyzed, and assigned an appropriate mitigation strategy.
+
+Result
+The Software Configuration Management and Risk Management documents for the Online ATM System were successfully prepared. The SCM process helps control software changes and versions, while risk management helps identify, analyze, and reduce potential risks associated with the system.
+
+=================================================================
+
+4. Study and usage of any Design phase CASE tool. 
+## 4\. Study and Usage of Design Phase CASE Tool
+
+### Aim
+
+To study and use a Design Phase CASE tool for designing the Online ATM System.
+
+### Tool Used
+
+**StarUML** – A UML-based CASE tool used for software analysis and design.
+
+### Procedure
+
+1. Create a new Online ATM System project.
+2. Identify actors and system functions.
+3. Create UML diagrams using StarUML.
+4. Design Use Case, Class, Sequence, and Activity diagrams.
+5. Save and review the diagrams.
+
+### Diagrams Created
+
+- Use Case Diagram
+- Class Diagram
+- Sequence Diagram
+- Activity Diagram
+
+### Result
+
+The Design Phase CASE tool was successfully studied and used to design the **Online ATM System** using UML diagrams.
+========================================================================================
+5. Performing the Design by using any Design phase CASE tools. 
+Aim
+To design the Online ATM System using a Design Phase CASE tool.
+
+Tool Used
+StarUML – UML-based CASE tool.
+
+Procedure
+Create a new project in StarUML.
+Create the Use Case Diagram for ATM operations.
+Create the Class Diagram for system classes.
+Create the Sequence Diagram for transactions.
+Create the Activity Diagram for ATM workflow.
+Save and verify the designed diagrams.
+Result
+The design of the Online ATM System was successfully performed using StarUML.
+
+
+--==================================================================
+6. Develop test cases for unit testing and integration testing. 
+## 6\. Develop Test Cases for Unit Testing and Integration Testing
+
+### Aim
+
+To develop and execute **unit test cases and integration test cases** for the Online ATM System using **Java in Eclipse**.
+
+### Software Used
+
+- **Eclipse IDE**
+- **Java**
+- **JUnit**
+
+### Unit Testing
+
+Unit testing tests individual modules separately.
+
+| Test Case | Module | Input | Expected Result |
+| --- | --- | --- | --- |
+| UT01 | Login | Correct PIN | Login successful |
+| UT02 | Login | Wrong PIN | Login failed |
+| UT03 | Balance | Valid account | Balance displayed |
+| UT04 | Withdrawal | Amount ≤ balance | Cash withdrawn |
+| UT05 | Withdrawal | Amount \> balance | Insufficient balance |
+
+### Sample Java Code
+
+Create `ATM.java`:
+
+```
+public class ATM {
+    private double balance = 10000;
+    private String pin = "1234";
+
+    public boolean login(String enteredPin) {
+        return pin.equals(enteredPin);
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+
+    public boolean withdraw(double amount) {
+        if (amount > 0 && amount <= balance) {
+            balance -= amount;
+            return true;
+        }
+        return false;
+    }
+
+    public boolean deposit(double amount) {
+        if (amount > 0) {
+            balance += amount;
+            return true;
+        }
+        return false;
+    }
+}
+```
+
+Create `ATMTest.java` using JUnit:
+
+```
+import static org.junit.Assert.*;
+import org.junit.Test;
+
+public class ATMTest {
+
+    @Test
+    public void testLogin() {
+        ATM atm = new ATM();
+        assertTrue(atm.login("1234"));
+    }
+
+    @Test
+    public void testWrongLogin() {
+        ATM atm = new ATM();
+        assertFalse(atm.login("9999"));
+    }
+
+    @Test
+    public void testWithdrawal() {
+        ATM atm = new ATM();
+        assertTrue(atm.withdraw(2000));
+        assertEquals(8000, atm.getBalance(), 0.01);
+    }
+
+    @Test
+    public void testDeposit() {
+        ATM atm = new ATM();
+        assertTrue(atm.deposit(2000));
+        assertEquals(12000, atm.getBalance(), 0.01);
+    }
+}
+```
+
+### Integration Testing
+
+Integration testing checks whether different modules work together correctly.
+
+**Example:** Login → Balance Enquiry → Withdrawal → Balance Update.
+
+| Test Case | Modules Integrated | Expected Result                          |
+| ---       | ---                | ---                                      |
+| IT01      | Login + Balance    | Balance displayed after successful login |
+| IT02      | Login + Withdrawal | Withdrawal allowed after authentication  |
+| IT03      | Withdrawal + Balance | Balance updated after withdrawal       |
+| IT04      | Deposit + Balance | Balance updated after deposit             |
+
+### Result
+
+The **unit and integration test cases for the Online ATM System were successfully developed**, and the sample Java programs can be executed using **JUnit in Eclipse**.
+For **IT01: Login + Balance**, you can use this simple JUnit program in Eclipse.
+
+IT01      | Login + Balance    | Balance displayed after successful login 
+### 1\. Create `ATM.java`
+
+```
+public class ATM {
+    private String pin = "1234";
+    private double balance = 10000;
+
+    public boolean login(String enteredPin) {
+        return pin.equals(enteredPin);
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+}
+```
+
+### 2\. Create `ATMIntegrationTest.java`
+
+```
+import static org.junit.Assert.*;
+import org.junit.Test;
+
+public class ATMIntegrationTest {
+
+    @Test
+    public void testLoginAndBalance() {
+
+        ATM atm = new ATM();
+
+        // Step 1: Login
+        boolean loginStatus = atm.login("1234");
+
+        // Step 2: Check balance only after successful login
+        assertTrue(loginStatus);
+
+        double balance = atm.getBalance();
+
+        // Expected balance = 10000
+        assertEquals(10000, balance, 0.01);
+    }
+}
+```
+
+### Expected Output in Eclipse
+
+Run `ATMIntegrationTest` as **JUnit Test**.
+
+```
+JUnit
+Tests run: 1
+Failures: 0
+Errors: 0
+
+BUILD SUCCESSFUL
+```
+
+### Test Case
+
+| Test Case | Input | Expected Output | Result |
+| --- | --- | --- | --- |
+| IT01 | PIN = 1234 | Balance = ₹10,000 displayed after successful login | Pass |
+
+**Result:** Login and Balance modules were successfully integrated and tested.
+======================================================================
+
+7. Develop test cases for various white box and black box testing techniques. 
+Aim
+To develop test cases for White Box Testing and Black Box Testing of the Online ATM System.
+
+A. White Box Testing
+White box testing checks the internal logic and code structure.
+Test Case	Technique	       Input	           Expected Result
+WB01	    Statement Coverage	Correct PIN	           Login successful
+WB02	    Branch Coverage	Wrong PIN	            Login failed
+WB03	   Condition Coverage	Withdrawal ≤ balance	Cash withdrawn
+WB04	   Path Testing	   Withdrawal > balance	    Insufficient balance
+B. Black Box Testing
+Black box testing checks system functionality without examining the internal code.
+
+Test Case	         Technique	      Input	                 Expected Result
+BB01	     Equivalence Partitioning	  Valid PIN: 1234	          Login successful
+BB02	     Equivalence Partitioning	  Invalid PIN: 9999	           Login failed
+BB03	     Boundary Value Analysis	  Withdrawal = ₹10,000	  Transaction successful
+BB04	     Boundary Value Analysis	  Withdrawal = ₹10,001	     Insufficient balance
+BB05	        Decision Table	   Valid PIN + sufficient balance	Cash withdrawn
+Result
+The White Box and Black Box test cases for the Online ATM System were successfully developed using statement coverage, 
+branch coverage, condition coverage, path testing, equivalence partitioning, boundary value analysis, and decision table testing.
+
+

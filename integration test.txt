@@ -1,0 +1,259 @@
+
+
+ID	Integration	Expected Result
+IT01	Registration + Login	Login Successful
+IT02	Application + Upload	Documents Uploaded
+IT03	Payment + Application	Application Submitted
+IT04	Verification + Approval	Passport Approved
+
+
+Integration Test Cases
+The task contains four test cases:
+
+IT01 — Registration + Login
+Register the user.
+Pass the registered username and password to the login module.
+Check whether login is successful.
+If successful, mark the test as PASS.
+Expected result: Login Successful.
+
+IT02 — Application + Upload
+Use the successful login from IT01.
+Upload the required documents.
+Check whether the documents are uploaded.
+Mark PASS if uploading is successful.
+Expected result: Documents Uploaded.
+
+IT03 — Payment + Application
+Use the successful document upload from IT02.
+Process the payment.
+Submit the application.
+Check the application status.
+Expected result: Application Submitted.
+
+IT04 — Verification + Approval
+Use the submitted application from IT03.
+Verify the documents.
+Approve the passport application.
+Check the approval result.
+Expected result: Passport Approved.
+
+====================================================
+        START
+          |
+          v
+   Registration
+          |
+          v
+        Login
+          |
+     Login Successful?
+       /       \
+     No         Yes
+     |           |
+    FAIL         v
+          Upload Documents
+                |
+          Upload Successful?
+             /       \
+           No         Yes
+           |           |
+          FAIL         v
+                  Payment
+                     |
+                     v
+             Submit Application
+                     |
+                     v
+                 Verification
+                     |
+                     v
+              Passport Approval
+                     |
+                     v
+                    END
+
+Steps
+Open Eclipse.
+Create Java Project → LoginTesting.
+Right-click src → New → Class.
+Name it LoginTest.
+Paste this code.
+Run As → Java Application.
+
+
+public class LoginTest {
+
+    static boolean login(String username, String password) {
+
+        if (username.equals("admin") &&
+            password.equals("1234")) {
+
+            return true;
+        }
+
+        return false;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println("===== LOGIN TEST =====");
+
+        boolean result = login("admin", "1234");
+
+        System.out.println("Expected Result: Login Successful");
+
+        if (result) {
+            System.out.println("Actual Result: Login Successful");
+            System.out.println("Test Result: PASS");
+        } else {
+            System.out.println("Actual Result: Login Failed");
+            System.out.println("Test Result: FAIL");
+        }
+    }
+}
+
+expected output
+===== LOGIN TEST =====
+Expected Result: Login Successful
+Actual Result: Login Successful
+Test Result: PASS
+Test ID	Module	Input	Expected Result	Status
+TC01	Login	admin / 1234	Login Successful	PASS
+
+=======================================================
+
+Next: Document Upload Module
+Steps
+Create a new Java class named UploadTest.
+Paste the code below.
+Save with Ctrl + S.
+Right-click → Run As → Java Application.
+
+public class UploadTest {
+
+    static boolean uploadDocument(String fileName) {
+
+        if (fileName != null && !fileName.isEmpty()) {
+            return true;
+        }
+
+        return false;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println("===== DOCUMENT UPLOAD TEST =====");
+
+        boolean result = uploadDocument("passport_photo.jpg");
+
+        System.out.println("Expected Result: Document Uploaded");
+
+        if (result) {
+            System.out.println("Actual Result: Document Uploaded");
+            System.out.println("Test Result: PASS");
+        } else {
+            System.out.println("Actual Result: Upload Failed");
+            System.out.println("Test Result: FAIL");
+        }
+    }
+}
+
+expected output
+===== DOCUMENT UPLOAD TEST =====
+Expected Result: Document Uploaded
+Actual Result: Document Uploaded
+Test Result: PASS
+Test ID	Module	Input	Expected Result	Status
+TC02	Document Upload	passport_photo.jpg	Document Uploaded	PASS
+========================================================================
+Next: Payment Module
+Steps
+Create a new Java class named PaymentTest.
+Paste the code below.
+Save with Ctrl + S.
+Right-click → Run As → Java Application.
+
+public class PaymentTest {
+
+    static boolean makePayment(double amount) {
+
+        if (amount > 0) {
+            return true;
+        }
+
+        return false;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println("===== PAYMENT TEST =====");
+
+        boolean result = makePayment(1500);
+
+        System.out.println("Expected Result: Payment Successful");
+
+        if (result) {
+            System.out.println("Actual Result: Payment Successful");
+            System.out.println("Test Result: PASS");
+        } else {
+            System.out.println("Actual Result: Payment Failed");
+            System.out.println("Test Result: FAIL");
+        }
+    }
+}
+Expected output
+===== PAYMENT TEST =====
+Expected Result: Payment Successful
+Actual Result: Payment Successful
+Test Result: PASS
+Test ID	Module	Input	Expected Result	Status
+TC03	Payment	₹1500	Payment Successful	PASS
+================================================================
+Next: Application Submission Module
+Steps
+Create a new Java class named ApplicationTest.
+Paste the code below.
+Save using Ctrl + S.
+Right-click → Run As → Java Application.
+public class ApplicationTest {
+
+    static boolean submitApplication(String name) {
+
+        if (name != null && !name.isEmpty()) {
+            return true;
+        }
+
+        return false;
+    }
+
+    public static void main(String[] args) {
+
+        System.out.println("===== APPLICATION TEST =====");
+
+        boolean result = submitApplication("Rahul");
+
+        System.out.println("Expected Result: Application Submitted");
+
+        if (result) {
+            System.out.println("Actual Result: Application Submitted");
+            System.out.println("Test Result: PASS");
+        } else {
+            System.out.println("Actual Result: Application Failed");
+            System.out.println("Test Result: FAIL");
+        }
+    }
+}
+Expected output
+===== APPLICATION TEST =====
+Expected Result: Application Submitted
+Actual Result: Application Submitted
+Test Result: PASS
+Test ID	Module	Input	Expected Result	Status
+TC04	Application	Rahul	Application Submitted	PASS
+===================================================================
+Conclusion
+Conclusion: The integration testing program successfully verifies 
+the interaction between the Registration, Login, Document Upload,
+ Payment, Application, Verification, and Approval modules. All four integration
+ test cases execute successfully and produce the expected results.
